@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Louhan Tinnis | Desenvolvedor</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: Arial, sans-serif;
+      background: #0f172a;
+      color: #f8fafc;
+      line-height: 1.7;
+    }
+    header {
+      padding: 22px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #334155;
+    }
+    header h2 { color: #38bdf8; }
+    nav a {
+      color: #e2e8f0;
+      text-decoration: none;
+      margin-left: 20px;
+    }
+    nav a:hover { color: #38bdf8; }
+    section { padding: 65px 8%; }
+    .hero { min-height: 390px; display: flex; flex-direction: column; justify-content: center; }
+    .hero h1 { font-size: clamp(2.2rem, 6vw, 3.5rem); }
+    .hero h1 span { color: #38bdf8; }
+    .hero p { max-width: 650px; color: #cbd5e1; margin: 15px 0 25px; }
+    .btn {
+      display: inline-block;
+      background: #0284c7;
+      color: white;
+      padding: 12px 22px;
+      border-radius: 8px;
+      text-decoration: none;
+      width: fit-content;
+    }
+    h2 { margin-bottom: 20px; color: #38bdf8; }
+    .about p { max-width: 750px; color: #cbd5e1; }
+    .skills, .projects { display: flex; flex-wrap: wrap; gap: 12px; }
+    .skill, .project {
+      background: #1e293b;
+      border: 1px solid #334155;
+      padding: 15px;
+      border-radius: 10px;
+    }
+    .project { flex: 1 1 250px; }
+    .project p { color: #cbd5e1; margin: 10px 0; }
+    .project a { color: #38bdf8; }
+    .contact p { margin: 8px 0; }
+    .contact a { color: #38bdf8; }
+    footer {
+      text-align: center;
+      padding: 25px;
+      border-top: 1px solid #334155;
+      color: #94a3b8;
+    }
+    @media (max-width: 600px) {
+      header { flex-direction: column; gap: 12px; }
+      nav a { margin: 0 7px; font-size: 14px; }
+      section { padding: 45px 6%; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h2>Louhan.dev</h2>
+    <nav>
+      <a href="#sobre">Sobre</a>
+      <a href="#tecnologias">Tecnologias</a>
+      <a href="#projetos">Projetos</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Olá, eu sou <span>Louhan Tinnis</span></h1>
+    <h3>Estudante de Sistemas de Informação</h3>
+    <p>Estou construindo minha carreira em desenvolvimento de software, aprendendo novas tecnologias e desenvolvendo projetos para transformar conhecimento em soluções.</p>
+    <a class="btn" href="#projetos">Conheça meus projetos</a>
+  </section>
+
+  <section class="about" id="sobre">
+    <h2>Sobre mim</h2>
+    <p>Sou estudante de Sistemas de Informação na UNIFACISA, em Campina Grande - PB. Tenho interesse em desenvolvimento web e programação. Busco uma oportunidade de estágio para aplicar meus conhecimentos, aprender com profissionais da área e evoluir na carreira.</p>
+  </section>
+
+  <section id="tecnologias">
+    <h2>Tecnologias</h2>
+    <div class="skills">
+      <span class="skill">JavaScript</span>
+      <span class="skill">React</span>
+      <span class="skill">Node.js</span>
+      <span class="skill">Python</span>
+      <span class="skill">Java</span>
+      <span class="skill">HTML</span>
+      <span class="skill">CSS</span>
+      <span class="skill">SQL</span>
+    </div>
+  </section>
+
+  <section id="projetos">
+    <h2>Meus projetos</h2>
+    <div class="projects">
+      <article class="project">
+        <h3>Lista de tarefas</h3>
+        <p>Projeto pessoal de gerenciamento de tarefas com funcionalidades de adicionar, concluir, filtrar e excluir atividades.</p>
+        <a href="https://github.com/GohanZXH/lista-de-tarefas-react" target="_blank">Ver no GitHub</a>
+      </article>
+    </div>
+  </section>
+
+  <section class="contact" id="contato">
+    <h2>Entre em contato</h2>
+    <p>Email: <a href="mailto:louhantinnis2@gmail.com">louhantinnis2@gmail.com</a></p>
+    <p>LinkedIn: <a href="https://www.linkedin.com/in/louhan-tinnis-b37a5a3ba" target="_blank">Meu LinkedIn</a></p>
+    <p>GitHub: <a href="https://github.com/GohanZXH" target="_blank">GohanZXH</a></p>
+  </section>
+
+  <footer>
+    <p>© 2026 Louhan Tinnis. Desenvolvido por mim.</p>
+  </footer>
+</body>
+</html>
